@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "id": "shufflez",
+  "kind": "effect",
+  "style": "granular",
+  "family": "Grain",
+  "tags": [
+    "chopping",
+    "pitch-shifter",
+    "freeze",
+    "reverse",
+    "glitch",
+    "sound-design",
+    "random",
+    "morphing"
+  ],
+  "clap": [
+    "audio-effect",
+    "granular",
+    "glitch",
+    "pitch-shifter",
+    "stereo"
+  ],
+  "vst3": "Fx|Delay|Pitch Shift"
+}

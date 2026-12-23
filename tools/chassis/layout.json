@@ -1,0 +1,150 @@
+{
+ "name": "Shufflez",
+ "cells": [
+  {
+   "par": "Fragment",
+   "c": 0,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Delay",
+   "c": 0,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Density",
+   "c": 0,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Feedback",
+   "c": 0,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Pitch In",
+   "c": 1,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Pitch Out",
+   "c": 1,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Rand Pitch",
+   "c": 1,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Envelope",
+   "c": 1,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Stereo",
+   "c": 2,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Reverse",
+   "c": 2,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Rand Size",
+   "c": 2,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Freeze",
+   "c": 2,
+   "r": 3,
+   "switch": true,
+   "steps": 0
+  },
+  {
+   "par": "Wander",
+   "c": 3,
+   "r": 0,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Glide",
+   "c": 3,
+   "r": 1,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Mix",
+   "c": 3,
+   "r": 2,
+   "switch": false,
+   "steps": 0
+  },
+  {
+   "par": "Level",
+   "c": 3,
+   "r": 3,
+   "switch": false,
+   "steps": 0
+  }
+ ],
+ "colours": [
+  [
+   232,
+   116,
+   66
+  ],
+  [
+   104,
+   152,
+   226
+  ],
+  [
+   62,
+   190,
+   142
+  ]
+ ],
+ "print": [
+  "micro-montage shuffler",
+  "Grain",
+  "two tracks crossing over, the sign for shuffle",
+  "Delay / Fragment",
+  [
+   "Splice",
+   "Pitch",
+   "Chance"
+  ],
+  {},
+  [
+   "Pitch In",
+   "Pitch Out"
+  ]
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Shufflez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Shfz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SHUFFLEZ",
+  "knobs": [
+    { "parameter": 1, "label": "Fragment" },
+    { "parameter": 2, "label": "Delay" },
+    { "parameter": 13, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 5, "label": "Pitch In" },
+    { "parameter": 6, "label": "PitchOut" },
+    { "parameter": 4, "label": "Feedback" }
+  ],
+  "file32": "VST/shufflez-arm32.so",
+  "file64": "VST/shufflez-arm64.so",
+  "description": "A micro-montage shuffler for sound design: it remembers the last seconds it heard and keeps cutting fragments out of them at random, each with its own start point, pitch slide, place in the stereo field and direction. An XY pad for fragment length and reach, feedback for fragments of fragments, Freeze, a Glide time that morphs from one preset into the next, and Wander for slow random drift.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
